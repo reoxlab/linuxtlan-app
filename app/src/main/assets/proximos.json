@@ -1,0 +1,136 @@
+{
+  "lanzamientos": [
+    {
+      "id": "tails",
+      "distro": "Tails",
+      "version": "7.19",
+      "ventana": "8–10 dic 2026",
+      "fecha": null,
+      "inicio_ventana": "2026-12-08",
+      "tipo": "aproximada",
+      "dias_restantes": 2,
+      "fuente": "https://lists.torproject.org",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/tails.html"
+    },
+    {
+      "id": "cachyos",
+      "distro": "CachyOS",
+      "version": "ISO mensual",
+      "ventana": "dic 2026",
+      "fecha": null,
+      "inicio_ventana": null,
+      "tipo": "aproximada",
+      "dias_restantes": null,
+      "fuente": "https://cachyos.org",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/cachyos.html"
+    },
+    {
+      "id": "kali",
+      "distro": "Kali Linux",
+      "version": "2026.4",
+      "ventana": "dic 2026",
+      "fecha": null,
+      "inicio_ventana": null,
+      "tipo": "aproximada",
+      "dias_restantes": null,
+      "fuente": "https://kali.org",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/kali.html"
+    },
+    {
+      "id": "linuxmint",
+      "distro": "Linux Mint",
+      "version": "27",
+      "ventana": "dic 2026",
+      "fecha": null,
+      "inicio_ventana": null,
+      "tipo": "aproximada",
+      "dias_restantes": null,
+      "fuente": "https://blog.linuxmint.com",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/linuxmint.html"
+    },
+    {
+      "id": "arch",
+      "distro": "Arch Linux",
+      "version": "2027.01.01",
+      "ventana": "1 ene 2027",
+      "fecha": "2027-01-01",
+      "inicio_ventana": null,
+      "tipo": "confirmada",
+      "dias_restantes": 26,
+      "fuente": "https://archlinux.org",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/arch.html"
+    },
+    {
+      "id": "fedora",
+      "distro": "Fedora Workstation",
+      "version": "46",
+      "ventana": "20 abr 2027",
+      "fecha": "2027-04-20",
+      "inicio_ventana": null,
+      "tipo": "confirmada",
+      "dias_restantes": 135,
+      "fuente": "https://fedoraproject.org",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/fedora.html"
+    },
+    {
+      "id": "ubuntu",
+      "distro": "Ubuntu",
+      "version": "27.04",
+      "ventana": "22 abr 2027",
+      "fecha": "2027-04-22",
+      "inicio_ventana": null,
+      "tipo": "confirmada",
+      "dias_restantes": 137,
+      "fuente": "https://documentation.ubuntu.com",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/ubuntu.html"
+    },
+    {
+      "id": "almalinux",
+      "distro": "AlmaLinux",
+      "version": "10.4",
+      "ventana": "may 2027",
+      "fecha": null,
+      "inicio_ventana": null,
+      "tipo": "aproximada",
+      "dias_restantes": null,
+      "fuente": "https://endoflife.date",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/almalinux.html"
+    },
+    {
+      "id": "rocky",
+      "distro": "Rocky Linux",
+      "version": "10.4",
+      "ventana": "may 2027",
+      "fecha": null,
+      "inicio_ventana": null,
+      "tipo": "aproximada",
+      "dias_restantes": null,
+      "fuente": "https://endoflife.date",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/rocky.html"
+    },
+    {
+      "id": "nixos",
+      "distro": "NixOS",
+      "version": "27.05",
+      "ventana": "may 2027",
+      "fecha": null,
+      "inicio_ventana": null,
+      "tipo": "aproximada",
+      "dias_restantes": null,
+      "fuente": "https://endoflife.date",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/nixos.html"
+    },
+    {
+      "id": "opensuse-leap",
+      "distro": "openSUSE Leap",
+      "version": "16.2",
+      "ventana": "1 oct–30 nov 2027",
+      "fecha": null,
+      "inicio_ventana": "2027-10-01",
+      "tipo": "aproximada",
+      "dias_restantes": 299,
+      "fuente": "https://en.opensuse.org",
+      "ficha": "https://linuxtlan.reoxlab.com/distro/opensuse-leap.html"
+    }
+  ]
+}
