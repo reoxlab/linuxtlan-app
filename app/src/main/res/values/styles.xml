@@ -1,0 +1,10 @@
+<resources>
+    <color name="carbon">#131315</color>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#131315</item>
+        <item name="android:colorAccent">#CCA757</item>
+        <item name="android:statusBarColor">#131315</item>
+        <item name="android:navigationBarColor">#131315</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>
