@@ -1,0 +1,9 @@
+Linuxtlan is the mobile companion of the Linuxtlan release calendar.
+
+It lists upcoming Linux distribution releases, confirmed dates first, followed by estimated months. Each release opens a detail view with links to the source and to the distro page on Linuxtlan.
+
+Follow a distro to get reminders at 09:00 local time, the day before and on release day. Preferences stay on the device.
+
+Below the calendar, the DistroRL benchmark table ranks the 82 campaign distros by geometric mean, with extras listed separately. Data refreshes every 6 hours and stays available offline.
+
+No accounts, no tracking. Free software under the GPL-3.0.

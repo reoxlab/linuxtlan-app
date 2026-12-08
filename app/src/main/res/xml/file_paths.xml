@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Rutas que FileProvider puede compartir: solo la caché, donde
+     Actualizaciones descarga el APK de la nueva versión. -->
+<paths>
+    <cache-path name="actualizaciones" path="." />
+</paths>

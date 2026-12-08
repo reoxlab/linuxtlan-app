@@ -1,0 +1,1 @@
+DistroRL benchmark table: the 82 campaign distros ranked by geometric mean, plus extras. In-app updates that respect the installer: F-Droid installs only get a notice with a link to F-Droid, GitHub installs can download the APK. GPL-3.0 license.

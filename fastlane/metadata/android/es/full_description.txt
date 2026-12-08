@@ -1,0 +1,9 @@
+Linuxtlan es la compañera móvil del calendario de lanzamientos de Linuxtlan.
+
+Muestra los próximos lanzamientos de distribuciones Linux, primero las fechas confirmadas y después los meses estimados. Cada lanzamiento abre un detalle con enlaces a la fuente y a la ficha de la distro en Linuxtlan.
+
+Sigue una distro para recibir avisos a las 09:00 locales, el día antes y el día del lanzamiento. Las preferencias se guardan en el dispositivo.
+
+Debajo del calendario, la tabla del benchmark DistroRL ordena las 82 distros de la campaña por media geométrica, con los extras aparte. Los datos se actualizan cada 6 h y quedan disponibles sin conexión.
+
+Sin cuentas ni rastreo. Software libre bajo GPL-3.0.

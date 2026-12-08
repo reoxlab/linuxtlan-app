@@ -1,0 +1,1 @@
+Tabla del benchmark DistroRL: las 82 distros de la campaña por media geométrica, más extras. Actualizaciones en la app según el instalador: si vino de F-Droid solo avisa y abre F-Droid; si vino de GitHub descarga el APK. Licencia GPL-3.0.

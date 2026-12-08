@@ -1,0 +1,39 @@
+# Borrador de metadatos para fdroiddata (NO se envía solo: la solicitud de
+# inclusión en F-Droid necesita una cuenta de GitLab y el tag v1.1.0 en
+# GitHub; ver el estado al final de este archivo).
+# Proceso vigente (guía oficial de F-Droid, dic 2026):
+#   1. Fork de https://gitlab.com/fdroid/fdroiddata, rama con el applicationId.
+#   2. Copiar este archivo a metadata/com.reoxlab.linuxtlan.yml en el fork.
+#   3. Abrir un merge request titulado «New App: com.reoxlab.linuxtlan»
+#      contra fdroid/fdroiddata:master y responder a la revisión.
+#   4. Las pipelines de CI del fork validan el metadato (`fdroid lint` y
+#      build); la revisión tarda días/semanas.
+# Nota sobre el autoupdate: la app NUNCA descarga APKs cuando el instalador
+# es F-Droid (ver Actualizaciones.kt: solo avisa y abre la página en
+# F-Droid); la descarga solo existe para instalaciones desde GitHub.
+Categories:
+  - Time
+License: GPL-3.0-only
+AuthorName: Francisco Peña Gallardo
+AuthorEmail: contacto@reoxlab.com
+AuthorWebSite: https://reoxlab.com
+WebSite: https://linuxtlan.reoxlab.com
+SourceCode: https://github.com/reoxlab/linuxtlan-app
+IssueTracker: https://github.com/reoxlab/linuxtlan-app/issues
+Changelog: https://github.com/reoxlab/linuxtlan-app/releases
+
+RepoType: git
+Repo: https://github.com/reoxlab/linuxtlan-app.git
+
+Builds:
+  - versionName: 1.1.0
+    versionCode: 2
+    commit: v1.1.0
+    subdir: app
+    gradle:
+      - yes
+
+AutoUpdateMode: Version v%v
+UpdateCheckMode: Tags
+CurrentVersion: 1.1.0
+CurrentVersionCode: 2
