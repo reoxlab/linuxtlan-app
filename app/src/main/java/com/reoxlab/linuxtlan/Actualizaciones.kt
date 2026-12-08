@@ -123,8 +123,9 @@ internal object Actualizaciones {
      * Convierte el texto JSON de la API de GitHub en [InfoRelease]. Lee el
      * versionCode de una línea `versionCode: N` en el cuerpo de la release;
      * si falta, [InfoRelease.codigoVersion] queda null y la comparación usa
-     * el versionName. El versionName se saca del tag sin la «v» inicial.
-     * Lanza JSONException si el texto no trae tag.
+     * el versionName. El versionName se saca del tag sin la «v» inicial. La
+     * línea `versionCode: N` es metadato para la app y se quita de las notas
+     * que se muestran al usuario. Lanza JSONException si el texto no trae tag.
      */
     fun parsear(texto: String): InfoRelease {
         val raiz = JSONObject(texto)
@@ -132,6 +133,7 @@ internal object Actualizaciones {
         val cuerpo = raiz.optString("body", "")
         val codigo = Regex("(?m)^versionCode:\\s*(\\d+)\\s*$").find(cuerpo)
             ?.groupValues?.getOrNull(1)?.toIntOrNull()
+        val notas = cuerpo.replace(Regex("(?m)^versionCode:\\s*\\d+\\s*\\r?\\n?"), "").trim()
         val nombre = etiqueta.removePrefix("v")
         var urlApk: String? = null
         val assets = raiz.optJSONArray("assets")
@@ -148,7 +150,7 @@ internal object Actualizaciones {
             etiqueta = etiqueta,
             nombreVersion = nombre,
             codigoVersion = codigo,
-            notas = cuerpo,
+            notas = notas,
             urlRelease = raiz.optString("html_url", ""),
             urlApk = urlApk
         )

@@ -10,7 +10,7 @@ La versión 1.1.0 está publicada en GitHub: [reoxlab/linuxtlan-app](https://git
 
 La app comprueba si hay una versión mayor al arrancar (como mucho una vez al día) y con el botón «Buscar actualizaciones» de la pantalla principal. Consulta `https://api.github.com/repos/reoxlab/linuxtlan-app/releases/latest` y muestra el changelog de la release en un diálogo.
 
-Convención de las releases (la API de GitHub no devuelve el `versionCode`): cada cuerpo de release lleva una línea `versionCode: N` con el versionCode del APK que publica (la 1.1.0 lleva `versionCode: 2`). La app lee el versionCode de esa línea; si falta, compara por `versionName`/tag como respaldo. Las releases futuras deben seguir esta convención.
+Convención de las releases (la API de GitHub no devuelve el `versionCode`): cada cuerpo de release lleva una línea `versionCode: N` con el versionCode del APK que publica (la 1.1.0 lleva `versionCode: 2`). La app lee el versionCode de esa línea; si falta, compara por `versionName`/tag como respaldo. La línea es metadato para la app y no se muestra en el diálogo de actualización. Las releases futuras deben seguir esta convención.
 
 El comportamiento depende del instalador: si la app se instaló desde F-Droid (`org.fdroid.fdroid`), solo avisa de la nueva versión y abre su página en F-Droid, sin descargar ningún APK. En cualquier otro caso (APK de GitHub) ofrece descargar el APK de la release y lanzar la instalación (permiso `REQUEST_INSTALL_PACKAGES` + `FileProvider`).
 
